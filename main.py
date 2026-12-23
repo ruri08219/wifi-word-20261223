@@ -11,13 +11,14 @@ Judge criteria in order: (1) one word + brief note on subject,
 (2) instant laugh, (3) vivid imagery, (4) economy of words,
 (5) clean, broadly shareable humour.
 
-Chosen (45 chars; note 5 words, 36 chars):
-"Ghosted. Router's online; the internet isn't."
+Chosen (50 chars; note 6 words, 41 chars):
+"Ghosted. Full bars, router online, internet isn't."
 Angle: the field is saturated with slow metaphors (glacial,
 molasses, pigeon post, prehistoric, tectonic), so this takes
-the other universal scene — full signal, router happily online,
+the other universal scene — full bars, router happily online,
 zero internet — in one modern word everyone gets instantly,
-with the punch ("isn't") in the last word.
+with the punch ("isn't") in the last word. Revised at submit
+time to put the full-bars image in the note itself.
 
 Runner-up (43 chars):
 "Dial-up. Even my loading bar needs loading."
@@ -29,8 +30,8 @@ import hashlib
 import os
 import stat
 
-LINE = "Ghosted. Router's online; the internet isn't."
-NOTE = "Router's online; the internet isn't."
+LINE = "Ghosted. Full bars, router online, internet isn't."
+NOTE = "Full bars, router online, internet isn't."
 
 OUT_PATH = "/output/entry.txt"
 
